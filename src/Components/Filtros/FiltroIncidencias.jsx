@@ -7,7 +7,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { toast } from "sonner";
 import { incidenceApi } from "../../utils/axiosConfig";
 import { setUser } from "../../redux/slices/AuthSlice";
-
+/*import..*/ 
 const FiltroIncidencias = ({ iconButtonStyle, inicio, setInicio, fin, setFin, estado, setEstado, refetch }) => {
     const [anchorEl, setAnchorEl] = useState(null);
     const dispatch = useDispatch();
